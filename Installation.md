@@ -1,18 +1,21 @@
-## Requirements
+### Requirements
 
 **Jcadmin** requires the following components:
 
-* **Linux**. The author has tested on Debian Linux (Jessie) running on AMD64, and Raspbian (Wheezy) running on Raspberry Pi model B.  It might be possible to run on Windows, but I have not tried.
-* Walter S Heath's [jcblock](http://jcblock.sourceforge.net) program. 
-* [Node.js](https://nodejs.org/) version 4.X or higher. Jcadmin was developed on v4.4.6. Some earlier versions might work.
+* **Linux** operating system. The author has tested on Debian Linux (Jessie) running on AMD64, and Raspbian (Wheezy) running on Raspberry Pi model B.  It might be possible to run on Windows, but I have not tried.
+* Walter S Heath's **[jcblock](http://jcblock.sourceforge.net)** program. 
+* **[Node.js](https://nodejs.org/)** version 4.X or higher. Jcadmin was developed on v4.4.6. Some earlier versions might work.
 
-## Installation Instructions
+### Installation
 
-- Download the [jcblock source code](https://sourceforge.net/projects/jcblock/files/) and follow the instructions for building and setting up jcblock on your machine.
+- Download the [jcblock source code](https://sourceforge.net/projects/jcblock/files/) and follow the instructions for building and setting up jcblock on your machine. Make a mental note of the directory where jcblock is running, especially where it stores its files `callerID.dat`, `whitelist.dat`, and `blacklist.dat`. You will need this directory later.
 
 - Install Node.js for your Linux system.
+
 - Clone this repo to a separate directory (for example, `/home/youraccount/jcadmin`).
-- Change into the jcadmin directory you just created and run the script `./initialize`.
+
+- Change into the jcadmin directory you just created and run the script `./initialize`. This will use npm to download required Node.js packages for you.
+
 - Create a `run` script to launch jcadmin for you, specifying the port number and jcblock directory on the command line. Here is what mine looks like:
 ````
 #!/bin/bash
