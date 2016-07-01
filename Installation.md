@@ -17,6 +17,7 @@
 * Change into the jcadmin directory you just cloned and run the script `./initialize`. This will use npm to download required Node.js packages for you.
 
 * Create a script to launch jcblock for you. My script for running jcblock is `/home/don/bin/jcblock.sh`. It contains the following:
+
 ````
 #!/bin/bash
 # jcblock.sh - Runs Walter S. Heath's jcblock program to block junk calls.
@@ -42,7 +43,7 @@ chmod +x /home/don/bin/jcadmin.sh
 chmod +x /home/don/bin/jcblock.sh
 ````
 
-* Run the scripts to test that they are working correctly. I recommend opening two terminal windows, one for each script. First run your jcblock script in the first terminal window, for example:
+* Run the scripts to verify that they are working correctly. I recommend opening two terminal windows, one for each script. First run your jcblock script in the first terminal window, for example:
 ````
 /home/don/bin/jcblock.sh
 ```` 
@@ -60,3 +61,5 @@ While both scripts are running, launch a web browser and visit the address `http
 ````
 
 * After setting up the `/etc/crontab` entries, you should probably reboot your machine to make sure they work. Repeat the test with browsing `http://server:9292` to confirm this.
+
+* Setup is now complete! Enjoy blocking all those telephone pests.
