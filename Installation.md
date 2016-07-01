@@ -1,7 +1,5 @@
 ### Requirements
 
-**Jcadmin** requires the following components:
-
 * **Linux** operating system. The author has tested on Debian Linux (Jessie) running on AMD64, and Raspbian (Wheezy) running on Raspberry Pi model B.  It might be possible to run on Windows, but I have not tried.
 
 * Walter S Heath's **[jcblock](http://jcblock.sourceforge.net)** program. 
