@@ -68,6 +68,8 @@ chmod +x /home/don/bin/jcadmin.sh
 chmod +x /home/don/bin/jcblock.sh
 ````
 
+### Test your setup
+
 * Run the scripts to verify that they are working correctly. I recommend opening two terminal windows, one for each script. First run your jcblock script in the first terminal window, for example:
 ````
 /home/don/bin/jcblock.sh
@@ -82,6 +84,8 @@ chmod +x /home/don/bin/jcblock.sh
 ![Call history](https://raw.githubusercontent.com/cosinekitty/jcadmin/master/screenshots/jcadmin-home.png "Call history")
 
 * **Try calling yourself!** Dial your land line from some other phone number, e.g. a cell phone. In the USA, caller ID is received between the first and second ring. Within 2-4 seconds of the silence after the first ring you should see your phone call show up in the browser. You **do not** need to refresh your browser!
+
+### Configure for automatic execution
 
 * If everything is working, you will now probably want to make your system automatically start the jcadmin and jcblock scripts every time it boots up.  I do this using `cron`.  Here are the entries I added to the bottom of my `/etc/crontab` file.  Change `don` to your own username and adjust the paths as needed for your own setup.
 ````
