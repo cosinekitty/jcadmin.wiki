@@ -4,3 +4,6 @@ Jcadmin is a Node.js server designed to run on the same machine as jcblock. It p
 
 Jcadmin makes maintaining jcblock much easier, eliminating the need to manually edit files. It also provides an easy way to see how often and when calls have been received from a given phone number.
 
+## Resources
+
+- [[Installation]]
