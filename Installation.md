@@ -93,7 +93,7 @@ chmod +x /home/don/bin/jcblock.sh
 
 ### Configure for automatic execution
 
-* If everything is working, you will now probably want to make your system automatically start the jcadmin and jcblock scripts every time it boots up.  I do this using `cron`. That means editing the text file `/etc/crontab`. Here is how to back up your existing `/etc/crontab` file (in case something goes wrong) and edit it to make the required changes:
+* If everything is working, you will now probably want to make your system automatically start the jcadmin and jcblock scripts every time it boots up.  I do this using `cron`. That means editing the text file `/etc/crontab`. Here is how to back up your existing `/etc/crontab` file (in case something goes wrong) and edit it to make the required changes. (You have to use `sudo` here to temporarily give yourself permission to edit protected system files.)
 ````
 sudo cp /etc/crontab /etc/backup.crontab
 sudo nano /etc/crontab
