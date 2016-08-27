@@ -45,10 +45,10 @@ sudo cp -R * /usr/local/
 #!/bin/bash
 # jcblock.sh - Runs Walter S. Heath's jcblock program to block junk calls.
 cd /home/don/phone/jcblock
-echo `date --rfc-3339=seconds` "**** Snoozing for 30 seconds..." >> jcblock.log
+echo `date --rfc-3339=seconds` "**** Snoozing for 30 seconds..." | tee -a jcblock.log
 sleep 30
-echo `date --rfc-3339=seconds` "**** Starting jcblock" >> jcblock.log
-./jcblock >> jcblock.log
+echo `date --rfc-3339=seconds` "**** Starting jcblock" | tee -a jcblock.log
+./jcblock | tee -a jcblock.log
 ````
 
 * Pick a port number for jcadmin to host its web server on your local network.  I use 9292, but you can use any value between 1024 and 65535, so long as nothing else on your system is already using it.  Take a look at your `/etc/services` file and choose a number from that range that is not already in use.
@@ -59,7 +59,7 @@ Customize the port number you just chose and the directory where jcblock hosts i
 #!/bin/bash
 # jcadmin.sh - Hosts junk call blocking web interface.
 cd /home/don/github/jcadmin
-node jcadmin.js 9292 /home/don/phone/jcblock >> jcadmin.log
+node jcadmin.js 9292 /home/don/phone/jcblock | tee -a jcadmin.log
 ````
 
 * Be sure to make both scripts executable, for example:
