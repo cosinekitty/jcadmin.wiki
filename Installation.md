@@ -39,7 +39,13 @@ sudo cp -R * /usr/local/
 
 ### Create scripts
 
-* Create a script to launch jcblock for you. My script for running jcblock is `/home/don/bin/jcblock.sh`. It contains the following:
+* You are going to need to edit some text files to complete this installation. If you already know how to do this, great. If you are new to Linux, you should probably stick with a simple text editor like `nano` for now.  That means you will enter commands that look like the following in a terminal window every time you want to edit a file:
+````
+nano filename
+````
+* This is just an example. Replace that `filename` with the actual name of whatever file you want to edit. When you are done making changes in the file, press Ctrl+X, then `nano` will ask you if you want to save your changes to the file (press Y) or not (press N).
+
+* Use your favorite text editor to create a script to launch jcblock for you. My script for running jcblock is `/home/don/bin/jcblock.sh`. It contains the following:
 
 ````
 #!/bin/bash
@@ -87,7 +93,7 @@ chmod +x /home/don/bin/jcblock.sh
 
 ### Configure for automatic execution
 
-* If everything is working, you will now probably want to make your system automatically start the jcadmin and jcblock scripts every time it boots up.  I do this using `cron`; that means editing the text file `/etc/crontab`. Here is how to back up your existing `/etc/crontab` file (in case something goes wrong) and edit it to make the required changes:
+* If everything is working, you will now probably want to make your system automatically start the jcadmin and jcblock scripts every time it boots up.  I do this using `cron`. That means editing the text file `/etc/crontab`. Here is how to back up your existing `/etc/crontab` file (in case something goes wrong) and edit it to make the required changes:
 ````
 sudo cp /etc/crontab /etc/backup.crontab
 sudo nano /etc/crontab
