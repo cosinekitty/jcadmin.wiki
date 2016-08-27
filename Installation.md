@@ -79,7 +79,7 @@ chmod +x /home/don/bin/jcblock.sh
 ````
 /home/don/bin/jcadmin.sh
 ````
-* While both scripts are running, launch a web browser and visit the address `http://server:9292`.  Substitute the name of your server and the port number you used in the `jcadmin.sh` script.  You should see something like this, although you might not have any calls received yet:
+* While both scripts are running, launch a web browser and visit the address `http://hostname:9292`.  Substitute the host name of your computer and the port number you used in the `jcadmin.sh` script.  (If you don't know your computer's host name, just enter the `hostname` command in a terminal window.)  You should see something like this, although you might not have any calls received yet:
 
 ![Call history](https://raw.githubusercontent.com/cosinekitty/jcadmin/master/screenshots/jcadmin-home.png "Call history")
 
@@ -87,12 +87,18 @@ chmod +x /home/don/bin/jcblock.sh
 
 ### Configure for automatic execution
 
-* If everything is working, you will now probably want to make your system automatically start the jcadmin and jcblock scripts every time it boots up.  I do this using `cron`.  Here are the entries I added to the bottom of my `/etc/crontab` file.  Change `don` to your own username and adjust the paths as needed for your own setup.
+* If everything is working, you will now probably want to make your system automatically start the jcadmin and jcblock scripts every time it boots up.  I do this using `cron`; that means editing the text file `/etc/crontab`. Here is how to back up your existing `/etc/crontab` file (in case something goes wrong) and edit it to make the required changes:
+````
+sudo cp /etc/crontab /etc/backup.crontab
+sudo nano /etc/crontab
+````
+
+* Here are the entries I added to the bottom of my `/etc/crontab` file. Change `don` to your own username and adjust the paths as needed for your own setup. Save the file and exit the `nano` editor by pressing Ctrl+X, then Y.
 ````
 @reboot don /home/don/bin/jcblock.sh
 @reboot don /home/don/bin/jcadmin.sh
 ````
 
-* After setting up the `/etc/crontab` entries, you should probably reboot your machine to make sure they work. Repeat the test with browsing `http://server:9292` to confirm this.
+* After setting up the `/etc/crontab` entries, you should probably reboot your machine to make sure they work. Repeat the test with browsing `http://hostname:9292` to confirm this. Remember to replace `hostname` with the actual host name of your machine. Enter the `hostname` command in a terminal window if you don't know your computer's host name.
 
 * Setup is now complete! Leave a browser tab always open to jcadmin and enjoy blocking all those telephone pests.
